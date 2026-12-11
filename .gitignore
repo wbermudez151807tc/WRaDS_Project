@@ -4,3 +4,4 @@ __pycache__/
 .env
 water_system.db
 oracleJdk-27/
+sqlite3.exe
